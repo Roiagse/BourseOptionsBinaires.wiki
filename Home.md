@@ -1,0 +1,1 @@
+salut, je suis Nathalie, étudiante. Depuis 2015, j’ai effectué le trading sur des plateformes démo.  Actuellement, je me sens prête à me lancer dans une vraie gestion de plateforme réelle. Je me sens très confiante  notamment avec la plateforme via [http://bourseoptionsbinaires.fr/](http://bourseoptionsbinaires.fr/). J’attends seulement le bon moment d’en commencer !
